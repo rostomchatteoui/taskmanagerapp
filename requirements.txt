@@ -1,0 +1,5 @@
+flask
+requests
+textblob
+huggingface_hub
+python-dotenv
